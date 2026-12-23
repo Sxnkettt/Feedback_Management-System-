@@ -1,0 +1,26 @@
+# Feedback Management System
+
+A desktop mini project built using Python, Tkinter and Excel.
+
+## Features
+- Submit, search, update and delete feedback
+- View all saved feedback records
+- Select a rating from 1 to 5
+
+## Technologies
+- Python
+- Tkinter
+- openpyxl
+- Excel
+
+## How to Run
+1. Install openpyxl: `pip install openpyxl`
+2. Run: `python feedback_management.py`
+
+The app creates the Excel file automatically if it doesn't exist.
+
+## Student
+Sanket Sachin Mahajan  
+Roll No. 24110143  
+Final Year BCA  
+G H Raisoni College of Engineering and Management, Jalgaon
